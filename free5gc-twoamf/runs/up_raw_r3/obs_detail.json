@@ -1,0 +1,26 @@
+{
+ "registration_requests": [
+  {
+   "t": 1795927426.839554,
+   "amf": "AMF1",
+   "type": "1",
+   "tmsi": "",
+   "guti": ""
+  },
+  {
+   "t": 1795927441.854175,
+   "amf": "AMF2",
+   "type": "2",
+   "tmsi": "1",
+   "guti": "02f839cafe0000000001"
+  },
+  {
+   "t": 1795927451.884121,
+   "amf": "AMF2",
+   "type": "1",
+   "tmsi": "1",
+   "guti": "02f839cafe0000000001"
+  }
+ ],
+ "radio_uplink_packets": 143
+}

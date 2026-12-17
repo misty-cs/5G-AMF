@@ -1,0 +1,154 @@
+2026-11-29T04:41:03.341829785Z [INFO][AMF][Main] AMF version:  
+	Not specify ldflags (which link version) during go build
+	go version: go1.26.10 linux/arm64
+2026-11-29T04:41:03.343126468Z [INFO][AMF][CFG] Read config from [./config/amfcfg.yaml]
+2026-11-29T04:41:03.347731276Z [INFO][AMF][Main] Log enable is set to [true]
+2026-11-29T04:41:03.347759193Z [INFO][AMF][Main] Log level is set to [debug]
+2026-11-29T04:41:03.347765485Z [INFO][AMF][Main] Report Caller is set to [false]
+2026-11-29T04:41:03.347849986Z [INFO][AMF][SBI] Binding addr: [amf2.free5gc.org:8000]
+2026-11-29T04:41:03.347885528Z [INFO][AMF][Util] amfconfig Info: Version[1.0.9]
+2026-11-29T04:41:03.348778748Z [DEBU][AMF][CFG] Fetching nfInstanceId from env var "AMF_NF_INSTANCE_ID"
+2026-11-29T04:41:03.348796165Z [DEBU][AMF][CFG] No value found for "AMF_NF_INSTANCE_ID" env, fallback on config nfInstanceId : c9f1f43d-9787-4a40-b817-7517b10d38a0
+2026-11-29T04:41:03.352111791Z [ERRO][AMF][Consumer] AMF register to NRF Error[Put "http://nrf.free5gc.org:8000/nnrf-nfm/v1/nf-instances/c9f1f43d-9787-4a40-b817-7517b10d38a0": dial tcp 10.100.200.3:8000: connect: connection refused]
+2026-11-29T04:41:05.358036613Z [INFO][AMF][Main] OAuth2 setting receive from NRF: false
+2026-11-29T04:41:05.358075530Z [INFO][AMF][Init] Initializing NGAP worker pool with 0 workers (buffer size: 1000)
+2026-11-29T04:41:05.358086197Z [INFO][AMF][Ngap] Initializing UE Scheduler with 4 workers
+2026-11-29T04:41:05.358109114Z [INFO][AMF][Ngap] Global UE Scheduler initialized with 4 workers, buffer size 1000
+2026-11-29T04:41:05.358146864Z [INFO][AMF][Ngap] Worker 1 started
+2026-11-29T04:41:05.358171656Z [INFO][AMF][Ngap] Worker 0 started
+2026-11-29T04:41:05.358196365Z [INFO][AMF][Ngap] Worker 3 started
+2026-11-29T04:41:05.358242782Z [INFO][AMF][Ngap] Worker 2 started
+2026-11-29T04:41:05.358451493Z [DEBU][AMF][Ngap] Resolved address 'amf2.free5gc.org' to 10.100.200.17
+2026-11-29T04:41:05.358489744Z [INFO][AMF][Init] Server started
+2026-11-29T04:41:05.358509202Z [INFO][AMF][SBI] Start SBI server (listen on amf2.free5gc.org:8000)
+2026-11-29T04:41:05.358547911Z [INFO][AMF][Consumer] NF heartbeat started, interval 10s
+2026-11-29T04:41:05.358591328Z [INFO][AMF][Ngap] Listen on 10.100.200.17:38412
+2026-11-29T04:41:33.271370336Z [DEBU][AMF][Ngap] Get default sent param[value: &{Stream:0 SSN:0 Flags:0 _:0 PPID:0 Context:0 TTL:0 TSN:0 CumTSN:0 AssocID:0}]
+2026-11-29T04:41:33.271407628Z [DEBU][AMF][Ngap] Set default sent param[value: &{Stream:0 SSN:0 Flags:0 _:0 PPID:1006632960 Context:0 TTL:0 TSN:0 CumTSN:0 AssocID:0}]
+2026-11-29T04:41:33.271413211Z [DEBU][AMF][Ngap] Subscribe SCTP event[DATA_IO, SHUTDOWN_EVENT, ASSOCIATION_CHANGE]
+2026-11-29T04:41:33.271416503Z [DEBU][AMF][Ngap] Set read buffer to 262144 bytes
+2026-11-29T04:41:33.271421128Z [DEBU][AMF][Ngap] Set read timeout: {Sec:2 Usec:0}
+2026-11-29T04:41:33.271439211Z [INFO][AMF][Ngap] [AMF] SCTP Accept from: 10.100.200.32:39835
+2026-11-29T04:41:33.271916218Z [DEBU][AMF][Ngap] Dispatching UE ID 0 to Worker 0 (hash-based routing)
+2026-11-29T04:41:33.271982677Z [DEBU][AMF][Ngap] Worker 0 processing task for UE ID 0 (ensuring per-UE sequentiality)
+2026-11-29T04:41:33.272056386Z [INFO][AMF][Ngap] Create a new NG connection for: 10.100.200.32:39835
+2026-11-29T04:41:33.272100970Z [INFO][AMF][Ngap][ran_addr:10.100.200.32:39835] Send NG-Setup response
+2026-11-29T04:41:33.272117887Z [DEBU][AMF][Ngap][ran_addr:10.100.200.32:39835] Send NGAP message To Ran
+2026-11-29T04:41:33.272147637Z [DEBU][AMF][Ngap][ran_addr:10.100.200.32:39835] Write 59 bytes
+2026-11-29T04:41:35.286206818Z [DEBU][AMF][Ngap] SCTP read timeout
+2026-11-29T04:41:37.332111827Z [DEBU][AMF][Ngap] SCTP read timeout
+2026-11-29T04:41:39.382088677Z [DEBU][AMF][Ngap] SCTP read timeout
+2026-11-29T04:41:40.007723394Z [DEBU][AMF][Ngap] Dispatching UE ID 1 to Worker 1 (hash-based routing)
+2026-11-29T04:41:40.007839604Z [DEBU][AMF][Ngap] Worker 1 processing task for UE ID 1 (ensuring per-UE sequentiality)
+2026-11-29T04:41:40.007905522Z [INFO][AMF][Ngap][amf_ue_ngap_id:RU:1,AU:1(3GPP)][ran_addr:10.100.200.32:39835] New RanUe [RanUeNgapID:1][AmfUeNgapID:1]
+2026-11-29T04:41:40.007914813Z [DEBU][AMF][Ngap][ran_addr:10.100.200.32:39835] New RanUe [RanUeNgapID: 1]
+2026-11-29T04:41:40.007942480Z [INFO][AMF][Ngap][amf_ue_ngap_id:RU:1,AU:1(3GPP)][ran_addr:10.100.200.32:39835] Find 5G-S-TMSI ["fe0000000001"] in InitialUEMessage
+2026-11-29T04:41:40.007948689Z [DEBU][AMF][Ngap][ran_addr:10.100.200.32:39835] 5G-S-TMSI 20893cbfe0000000001
+2026-11-29T04:41:40.007951481Z [INFO][AMF][Ngap][amf_ue_ngap_id:RU:1,AU:1(3GPP)][ran_addr:10.100.200.32:39835] Send Registration Reject
+2026-11-29T04:41:40.007955272Z [INFO][AMF][Ngap][amf_ue_ngap_id:RU:1,AU:1(3GPP)][ran_addr:10.100.200.32:39835] Send Downlink Nas Transport
+2026-11-29T04:41:40.007966606Z [WARN][AMF][Ngap][amf_ue_ngap_id:RU:1,AU:1(3GPP)][ran_addr:10.100.200.32:39835] AmfUe is nil
+2026-11-29T04:41:40.007970856Z [DEBU][AMF][Ngap][ran_addr:10.100.200.32:39835] Send NGAP message To Ran
+2026-11-29T04:41:40.007990981Z [DEBU][AMF][Ngap][ran_addr:10.100.200.32:39835] Write 31 bytes
+2026-11-29T04:41:40.007996773Z [WARN][AMF][Ngap][amf_ue_ngap_id:RU:1,AU:1(3GPP)][ran_addr:10.100.200.32:39835] Send RegistrationReject [Cause5GMMImplicitlyDeregistered]
+2026-11-29T04:41:40.007998690Z [INFO][AMF][Ngap][amf_ue_ngap_id:RU:1,AU:1(3GPP)][ran_addr:10.100.200.32:39835] Send UE Context Release Command
+2026-11-29T04:41:40.008019231Z [WARN][AMF][Ngap][amf_ue_ngap_id:RU:1,AU:1(3GPP)][ran_addr:10.100.200.32:39835] AmfUe is nil
+2026-11-29T04:41:40.008023190Z [DEBU][AMF][Ngap][ran_addr:10.100.200.32:39835] Send NGAP message To Ran
+2026-11-29T04:41:40.008026357Z [DEBU][AMF][Ngap][ran_addr:10.100.200.32:39835] Write 20 bytes
+2026-11-29T04:41:40.008376069Z [DEBU][AMF][Ngap] Dispatching UE ID 1 to Worker 1 (hash-based routing)
+2026-11-29T04:41:40.008471446Z [DEBU][AMF][Ngap] Worker 1 processing task for UE ID 1 (ensuring per-UE sequentiality)
+2026-11-29T04:41:40.008486988Z [ERRO][AMF][Ngap][ran_addr:10.100.200.32:39835] No UE Context of RanUe with RANUENGAPID[1] AMFUENGAPID[1]
+2026-11-29T04:41:40.008502863Z [DEBU][AMF][Ngap] Dispatching UE ID 1 to Worker 1 (hash-based routing)
+2026-11-29T04:41:40.008522071Z [DEBU][AMF][Ngap] Worker 1 processing task for UE ID 1 (ensuring per-UE sequentiality)
+2026-11-29T04:41:40.008543280Z [ERRO][AMF][Ngap][ran_addr:10.100.200.32:39835] Find UE context: no RanUe Context[AmfUeNgapID: 1, RanUeNgapID: 1]
+2026-11-29T04:41:42.072206650Z [DEBU][AMF][Ngap] SCTP read timeout
+2026-11-29T04:41:44.120349564Z [DEBU][AMF][Ngap] SCTP read timeout
+2026-11-29T04:41:46.169153023Z [DEBU][AMF][Ngap] SCTP read timeout
+2026-11-29T04:41:48.214009550Z [DEBU][AMF][Ngap] SCTP read timeout
+2026-11-29T04:41:50.033361854Z [DEBU][AMF][Ngap] Dispatching UE ID 2 to Worker 2 (hash-based routing)
+2026-11-29T04:41:50.033425313Z [DEBU][AMF][Ngap] Worker 2 processing task for UE ID 2 (ensuring per-UE sequentiality)
+2026-11-29T04:41:50.033484480Z [INFO][AMF][Ngap][amf_ue_ngap_id:RU:2,AU:2(3GPP)][ran_addr:10.100.200.32:39835] New RanUe [RanUeNgapID:2][AmfUeNgapID:2]
+2026-11-29T04:41:50.033493689Z [DEBU][AMF][Ngap][ran_addr:10.100.200.32:39835] New RanUe [RanUeNgapID: 2]
+2026-11-29T04:41:50.033508022Z [INFO][AMF][Ngap][amf_ue_ngap_id:RU:2,AU:2(3GPP)][ran_addr:10.100.200.32:39835] Find 5G-S-TMSI ["fe0000000001"] in InitialUEMessage
+2026-11-29T04:41:50.033511481Z [DEBU][AMF][Ngap][ran_addr:10.100.200.32:39835] 5G-S-TMSI 20893cbfe0000000001
+2026-11-29T04:41:50.033521023Z [DEBU][AMF][Ngap][ran_addr:10.100.200.32:39835] Trigger initial Context Setup procedure
+2026-11-29T04:41:50.033530189Z [INFO][AMF][CTX] New AmfUe [supi:][guti:20893cb010000000001]
+2026-11-29T04:41:50.033546773Z [WARN][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:] NAS MAC verification failed(received: 0x1e08ffc2, expected: 0x00000000)
+2026-11-29T04:41:50.033558190Z [INFO][AMF][Gmm] Handle event[Gmm Message], transition from [Deregistered] to [Deregistered]
+2026-11-29T04:41:50.033566690Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:] GmmMessageEvent at GMM State[DeRegistered]
+2026-11-29T04:41:50.033569065Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:] Handle Registration Request
+2026-11-29T04:41:50.033575232Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:] OnGoing[Nothing]->[Registration] PPI[0]->[0]
+2026-11-29T04:41:50.033611774Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:] RegistrationType: Initial Registration
+2026-11-29T04:41:50.033614482Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:] MobileIdentity5GS: GUTI[20893cafe0000000001]
+2026-11-29T04:41:50.033624482Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:] Serving AMF has changed: guamiFromUeGuti[{PlmnId:0x36390d092d20 AmfId:cafe00}], servedGuami[{PlmnId:0x36390cc47e90 AmfId:cb0100}]
+2026-11-29T04:41:50.033632399Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:] ContextTransfer from old AMF[&{208 93 } cafe00]
+2026-11-29T04:41:50.038474046Z [DEBU][AMF][Consumer] UeContextTransferRspData: {UeContext:0x36390d1c4008 UeRadioCapability:<nil> UeRadioCapabilityForPaging:<nil> UeNbiotRadioCapability:<nil> SupportedFeatures:}
+2026-11-29T04:41:50.038506297Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:] ch5 fix: NAS message container deciphered after UEContextTransfer
+2026-11-29T04:41:50.038512922Z [INFO][AMF][Gmm] Handle event[Start Authentication], transition from [Deregistered] to [Authentication]
+2026-11-29T04:41:50.038520047Z [DEBU][AMF][Gmm] Start Authentication
+2026-11-29T04:41:50.038522380Z [DEBU][AMF][Gmm] Exit event
+2026-11-29T04:41:50.038525005Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:] EntryEvent at GMM State[Authentication]
+2026-11-29T04:41:50.038530005Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:] AuthRestartEvent at GMM State[Authentication]
+2026-11-29T04:41:50.038532755Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:] Authentication procedure
+2026-11-29T04:41:50.038534714Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:] UE has SUCI / SUPI
+2026-11-29T04:41:50.038541755Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:] UE has a valid security context - skip the authentication procedure
+2026-11-29T04:41:50.038545380Z [INFO][AMF][Gmm] Handle event[Authentication Success], transition from [Authentication] to [SecurityMode]
+2026-11-29T04:41:50.038546797Z [DEBU][AMF][Gmm] Authentication Success
+2026-11-29T04:41:50.038548255Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:] Exit event
+2026-11-29T04:41:50.038557714Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] EntryEvent at GMM State[SecurityMode]
+2026-11-29T04:41:50.038559881Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] UE has a valid security context - skip security mode control procedure
+2026-11-29T04:41:50.038562506Z [INFO][AMF][Gmm] Handle event[SecurityMode Success], transition from [SecurityMode] to [ContextSetup]
+2026-11-29T04:41:50.038564297Z [DEBU][AMF][Gmm] SecurityMode Success
+2026-11-29T04:41:50.038565839Z [DEBU][AMF][Gmm] Exit event
+2026-11-29T04:41:50.038568006Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] EntryEvent at GMM State[ContextSetup]
+2026-11-29T04:41:50.038572839Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] Handle InitialRegistration
+2026-11-29T04:41:50.041270583Z [INFO][AMF][Gmm] RequestedNssai: &{SNSSAIs:[{SST:1 MappedHPLMNSST:0 SD:010203 MappedHPLMNSD:} {SST:1 MappedHPLMNSST:0 SD:112233 MappedHPLMNSD:} {SST:1 MappedHPLMNSST:0 SD:010203 MappedHPLMNSD:} {SST:1 MappedHPLMNSST:0 SD:112233 MappedHPLMNSD:}]}
+2026-11-29T04:41:50.041284291Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] RequestedNssai - ServingSnssai: &{Sst:1 Sd:010203}, HomeSnssai: <nil>
+2026-11-29T04:41:50.041289958Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] RequestedNssai - ServingSnssai: &{Sst:1 Sd:112233}, HomeSnssai: <nil>
+2026-11-29T04:41:50.041292417Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] RequestedNssai - ServingSnssai: &{Sst:1 Sd:010203}, HomeSnssai: <nil>
+2026-11-29T04:41:50.041294375Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] RequestedNssai - ServingSnssai: &{Sst:1 Sd:112233}, HomeSnssai: <nil>
+2026-11-29T04:41:50.041754589Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] Registration Status Transfer complete
+2026-11-29T04:41:50.041762298Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] communicateWithUDM
+2026-11-29T04:41:50.049992573Z [DEBU][AMF][Util] AMFContext::AuthorizationCheck: OAuth2 not required
+2026-11-29T04:41:50.050012740Z [DEBU][AMF][Util] RouterAuthorizationCheck: Check Authorized
+2026-11-29T04:41:50.050038865Z [INFO][AMF][Comm] Handle AMF Status Change Subscribe Request
+2026-11-29T04:41:50.050047990Z [INFO][AMF][Comm] new AMF Status Subscription[1]
+2026-11-29T04:41:50.050070157Z [INFO][AMF][GIN] | 201 |   10.100.200.63 | POST    | /namf-comm/v1/subscriptions |  |
+2026-11-29T04:41:50.050250826Z [DEBU][AMF][Consumer] location header: http://10.100.200.63:8000/npcf-am-policy-control/v1/policies/imsi-208930000000001-2
+2026-11-29T04:41:50.050265743Z [DEBU][AMF][Consumer] UE AM Policy Association ID: imsi-208930000000001-2
+2026-11-29T04:41:50.050274160Z [DEBU][AMF][Consumer] AmPolicyAssociation: &{Request:0x36390d0a8800 Triggers:[] ServAreaRes:<nil> WlServAreaRes:<nil> Rfsp:0 TargetRfsp:0 SmfSelInfo:<nil> UeAmbr:<nil> UeSliceMbrs:[] Pras:map[] SuppFeat:00 PcfUeInfo:<nil> MatchPdus:[] AsTimeDisParam:<nil>}
+2026-11-29T04:41:50.050280785Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] Use original GUTI[20893cafe0000000001]
+2026-11-29T04:41:50.050284993Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] Send Registration Accept
+2026-11-29T04:41:50.050294452Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] Security header type: Integrity Protected And Ciphered
+2026-11-29T04:41:50.050304910Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] Start T3550 timer
+2026-11-29T04:41:50.050325494Z [INFO][AMF][Ngap][amf_ue_ngap_id:RU:2,AU:2(3GPP)][ran_addr:10.100.200.32:39835] Send Initial Context Setup Request
+2026-11-29T04:41:50.050359369Z [DEBU][AMF][Ngap][ran_addr:10.100.200.32:39835] Send NGAP message To Ran
+2026-11-29T04:41:50.050394203Z [DEBU][AMF][Ngap][ran_addr:10.100.200.32:39835] Write 175 bytes
+2026-11-29T04:41:50.050540372Z [DEBU][AMF][Ngap] Dispatching UE ID 2 to Worker 2 (hash-based routing)
+2026-11-29T04:41:50.050630039Z [DEBU][AMF][Ngap] Worker 2 processing task for UE ID 2 (ensuring per-UE sequentiality)
+2026-11-29T04:41:50.252499364Z [DEBU][AMF][Ngap] Dispatching UE ID 2 to Worker 2 (hash-based routing)
+2026-11-29T04:41:50.252552614Z [DEBU][AMF][Ngap] Worker 2 processing task for UE ID 2 (ensuring per-UE sequentiality)
+2026-11-29T04:41:50.252604740Z [INFO][AMF][Gmm] Handle event[Gmm Message], transition from [ContextSetup] to [ContextSetup]
+2026-11-29T04:41:50.252610282Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] GmmMessageEvent at GMM State[ContextSetup]
+2026-11-29T04:41:50.252614948Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] Handle Registration Complete
+2026-11-29T04:41:50.252617615Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] Stop T3550 timer
+2026-11-29T04:41:50.252629282Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] Security header type: Integrity Protected And Ciphered
+2026-11-29T04:41:50.252669824Z [INFO][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] Send Configuration Update Command
+2026-11-29T04:41:50.252675824Z [INFO][AMF][Ngap][amf_ue_ngap_id:RU:2,AU:2(3GPP)][ran_addr:10.100.200.32:39835] Send Downlink Nas Transport
+2026-11-29T04:41:50.252690408Z [DEBU][AMF][Ngap][ran_addr:10.100.200.32:39835] Send NGAP message To Ran
+2026-11-29T04:41:50.252717867Z [DEBU][AMF][Ngap][ran_addr:10.100.200.32:39835] Write 72 bytes
+2026-11-29T04:41:50.252724742Z [INFO][AMF][Gmm] Handle event[ContextSetup Success], transition from [ContextSetup] to [Registered]
+2026-11-29T04:41:50.252731617Z [DEBU][AMF][Gmm] ContextSetup Success
+2026-11-29T04:41:50.252733492Z [DEBU][AMF][Gmm] Exit event
+2026-11-29T04:41:50.252735867Z [DEBU][AMF][Gmm][amf_ue_ngap_id:RU:2,AU:2(3GPP)][supi:SUPI:imsi-208930000000001] EntryEvent at GMM State[Registered]
+2026-11-29T04:41:52.308909032Z [DEBU][AMF][Ngap] SCTP read timeout
+2026-11-29T04:41:54.361173183Z [DEBU][AMF][Ngap] SCTP read timeout
+2026-11-29T04:41:56.409112103Z [DEBU][AMF][Ngap] SCTP read timeout
+2026-11-29T04:41:57.532347994Z [DEBU][AMF][Util] AMFContext::AuthorizationCheck: OAuth2 not required
+2026-11-29T04:41:57.532363661Z [DEBU][AMF][Util] RouterAuthorizationCheck: Check Authorized
+2026-11-29T04:41:57.532368744Z [INFO][AMF][Producer] [OAM] Handle Registered UE Context
+2026-11-29T04:41:57.532436162Z [INFO][AMF][GIN] | 200 |   10.100.200.50 | GET     | /namf-oam/v1/registered-ue-context |  |
+2026-11-29T04:41:57.567310290Z [DEBU][AMF][Util] AMFContext::AuthorizationCheck: OAuth2 not required
+2026-11-29T04:41:57.567339332Z [DEBU][AMF][Util] RouterAuthorizationCheck: Check Authorized
+2026-11-29T04:41:57.567419583Z [INFO][AMF][Ee] Handle Modify AMF Event Subscription
+2026-11-29T04:41:57.567483250Z [INFO][AMF][GIN] | 404 |   10.100.200.50 | PATCH   | /namf-evts/v1/subscriptions/1 |  |
+2026-11-29T04:41:58.452934505Z [DEBU][AMF][Ngap] SCTP read timeout

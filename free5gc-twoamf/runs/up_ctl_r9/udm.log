@@ -1,0 +1,39 @@
+2026-11-29T05:35:49.286003432Z [INFO][UDM][Main] UDM version:  
+	Not specify ldflags (which link version) during go build
+	go version: go1.26.2 linux/arm64
+2026-11-29T05:35:49.288074558Z [INFO][UDM][CFG] Read config from [./config/udmcfg.yaml]
+2026-11-29T05:35:49.289430041Z [INFO][UDM][Main] Log enable is set to [true]
+2026-11-29T05:35:49.289838974Z [INFO][UDM][Main] Log level is set to [info]
+2026-11-29T05:35:49.289848684Z [INFO][UDM][Main] Report Caller is set to [false]
+2026-11-29T05:35:49.289858310Z [INFO][UDM][Util] udmconfig Info: Version[1.0.3] Description[UDM initial local configuration]
+2026-11-29T05:35:49.290060422Z [INFO][UDM][SBI] Binding addr: [udm.free5gc.org:8000]
+2026-11-29T05:35:49.290099261Z [INFO][UDM][Init] Server started
+2026-11-29T05:35:49.290104220Z [INFO][UDM][SBI] Starting server...
+2026-11-29T05:35:49.292871944Z [ERRO][UDM][Consumer] UDM register to NRF Error[Put "http://nrf.free5gc.org:8000/nnrf-nfm/v1/nf-instances/f7fe1f3e-452f-41dc-b7fd-f97290af65dd": dial tcp 10.100.200.3:8000: connect: connection refused]
+2026-11-29T05:35:51.298751788Z [INFO][UDM][Main] OAuth2 setting receive from NRF: false
+2026-11-29T05:35:51.298787293Z [INFO][UDM][SBI] Start SBI server (listen on udm.free5gc.org:8000)
+2026-11-29T05:36:14.078847944Z [INFO][UDM][UEAU] Handle GenerateAuthDataRequest
+2026-11-29T05:36:14.079089189Z [INFO][UDM][Suci] scheme 0
+2026-11-29T05:36:14.079099440Z [INFO][UDM][Suci] SUPI type is IMSI
+2026-11-29T05:36:14.097324330Z [INFO][UDM][Proc] ModifyAuthenticationSubscriptionRequest:  [{replace /sequenceNumber  { 000000000024 map[] 0 }}]
+2026-11-29T05:36:14.100669629Z [INFO][UDM][GIN] | 200 |   10.100.200.61 | POST    | /nudm-ueau/v1/suci-0-208-93-0000-0-0-0000000001/security-information/generate-auth-data |  |
+2026-11-29T05:36:14.108635962Z [INFO][UDM][UEAU] Handle ConfirmAuthDataRequest
+2026-11-29T05:36:14.120204800Z [INFO][UDM][GIN] | 201 |   10.100.200.61 | POST    | /nudm-ueau/v1/imsi-208930000000001/auth-events |  |
+2026-11-29T05:36:14.127376929Z [INFO][UDM][Consumer] TwoLayerPathHandlerFunc,  imsi-208930000000001 nssai
+2026-11-29T05:36:14.127547664Z [INFO][UDM][SDM] Handle GetNssai
+2026-11-29T05:36:14.130893088Z [INFO][UDM][GIN] | 200 |   10.100.200.16 | GET     | /nudm-sdm/v2/imsi-208930000000001/nssai?plmn-id=%7B%22mcc%22%3A%22208%22%2C%22mnc%22%3A%2293%22%7D |  |
+2026-11-29T05:36:14.135339054Z [INFO][UDM][UECM] Handle RegistrationAmf3gppAccess
+2026-11-29T05:36:14.135369850Z [INFO][UDM][UECM] UEID: imsi-208930000000001
+2026-11-29T05:36:14.143360395Z [INFO][UDM][GIN] | 201 |   10.100.200.16 | PUT     | /nudm-uecm/v1/imsi-208930000000001/registrations/amf-3gpp-access |  |
+2026-11-29T05:36:14.144037331Z [INFO][UDM][Consumer] TwoLayerPathHandlerFunc,  imsi-208930000000001 am-data
+2026-11-29T05:36:14.144092298Z [INFO][UDM][SDM] Handle GetAmData
+2026-11-29T05:36:14.147092837Z [INFO][UDM][GIN] | 200 |   10.100.200.16 | GET     | /nudm-sdm/v2/imsi-208930000000001/am-data?plmn-id=%7B%22mcc%22%3A%22208%22%2C%22mnc%22%3A%2293%22%7D |  |
+2026-11-29T05:36:14.151511090Z [INFO][UDM][Consumer] TwoLayerPathHandlerFunc,  imsi-208930000000001 smf-select-data
+2026-11-29T05:36:14.151558180Z [INFO][UDM][SDM] Handle GetSmfSelectData
+2026-11-29T05:36:14.153349410Z [INFO][UDM][GIN] | 200 |   10.100.200.16 | GET     | /nudm-sdm/v2/imsi-208930000000001/smf-select-data?plmn-id=%7B%22mcc%22%3A%22208%22%2C%22mnc%22%3A%2293%22%7D |  |
+2026-11-29T05:36:14.154027763Z [INFO][UDM][Consumer] TwoLayerPathHandlerFunc,  imsi-208930000000001 ue-context-in-smf-data
+2026-11-29T05:36:14.154064602Z [INFO][UDM][SDM] Handle GetUeContextInSmfData
+2026-11-29T05:36:14.156975919Z [INFO][UDM][GIN] | 200 |   10.100.200.16 | GET     | /nudm-sdm/v2/imsi-208930000000001/ue-context-in-smf-data |  |
+2026-11-29T05:36:14.158283367Z [INFO][UDM][Consumer] TwoLayerPathHandlerFunc,  imsi-208930000000001 sdm-subscriptions
+2026-11-29T05:36:14.158886125Z [INFO][UDM][SDM] Handle Subscribe
+2026-11-29T05:36:14.166531327Z [INFO][UDM][GIN] | 201 |   10.100.200.16 | POST    | /nudm-sdm/v2/imsi-208930000000001/sdm-subscriptions |  |

@@ -1,6 +1,6 @@
-# What Survives an AMF Change? Artifact
+# AMF-Track Artifact
 
-This artifact contains the testbed, local patches, run scripts, per-run logs and captures, and summary tables for the NetSoft 2027 paper "What Survives an AMF Change? Measuring Per-UE State Continuity in Open-Source 5G Cores."
+This artifact contains the testbed, local patches, run scripts, per-run logs and captures, and summary tables for the NetSoft 2027 paper "AMF-Track: Measuring Device-State Continuity During AMF Changes in Open-Source 5G Cores."
 
 ## Layout
 
@@ -10,9 +10,12 @@ This artifact contains the testbed, local patches, run scripts, per-run logs and
 | `free5gc-twoamf/amf-patched/` | Dockerfile that builds the free5GC AMF from `free5gc/amf` @ `b626080`, plus the local patches and the logging-only state trace (`ch5_trace.go`) |
 | `free5gc-twoamf/ueransim-patched/` | Dockerfile that builds UERANSIM @ `4f45e18` with the four UE conformance patches (Table III) |
 | `free5gc-twoamf/runs/` | One folder per run: NF logs, `cap.pcap` (N2 and SBI), metadata with container start times |
+| `free5gc-twoamf/docker-compose.ip.yaml`, `free5gc-twoamf/config_ip/` | Compose override and configs that register the NFs by IP address, needed for the newer free5GC AMF (`9e73eb4`) |
+| `twoamf` | Link to `free5gc-twoamf/`; the scripts use this shorter name |
 | `open5gs-twoamf/` | Two-AMF Open5GS testbed (Open5GS @ `3e007dd`, built by `image/Dockerfile`), configs, run scripts, runs |
 | `scripts/` | Batch drivers (`batch_*.sh`) and summarisers (`summarise_*`) |
 | `results/` | Per-run CSV tables produced by the summarisers |
+| `RESULTS_UPSTREAM_RECHECK.md` | Notes on the tests with the newer free5GC AMF (`9e73eb4`) |
 | `PATCHES.md` | Every local patch: what it changes, its 3GPP basis, the image tag that contains it, and which runs used it |
 
 ## Requirements
@@ -31,6 +34,9 @@ docker build --build-arg APPLY_FIX=1 -t ch5/free5gc-amf:fixed .
 docker build --build-arg APPLY_FIX=1 --build-arg TRACE=1 -t ch5/free5gc-amf:fixed-trace .
 docker build --build-arg APPLY_FIX=0 --build-arg TRACE=1 -t ch5/free5gc-amf:main-trace .
 docker build --build-arg APPLY_FIX=1 --build-arg GUTI_REPAIR=1 -t ch5/free5gc-amf:fixed-gutirepair .
+# Newer free5GC AMF (commit 9e73eb4), as released and with the registration fix
+docker build --build-arg AMF_COMMIT=9e73eb4 --build-arg APPLY_FIX=0 -t ch5/free5gc-amf:up9e73eb4 .
+docker build --build-arg AMF_COMMIT=9e73eb4 --build-arg APPLY_FIX=1 -t ch5/free5gc-amf:up9e73eb4-fixed .
 ```
 
 Then:
@@ -54,6 +60,7 @@ Run batch drivers from the artifact root. Every run starts from a fresh deployme
 | Table VI, Experiment 3 (periodic registration after the move) | `scripts/batch_exp3.sh` | `scripts/summarise_exp3.py` | `results/exp3_runs.csv` |
 | Finding 3b, identity on the simulated radio link | `scripts/batch_exp3_obs.sh` | `scripts/summarise_obs.py` | `results/obs_runs.csv` |
 | GUTI repair test | `scripts/batch_gutirepair.sh` | `scripts/summarise_gutirepair.py`, `scripts/scan_old_guti.py` | `results/gutirepair_runs.csv`, `results/gutirepair_oldguti_scan.csv` |
+| Experiments 1 and 3, newer free5GC AMF `9e73eb4` (runs `up_raw_*`, `up_fix_*`, `up_ctl_*`) and the older build registered by IP (`up_oldip_*`) | `scripts/batch_uprecheck.sh` | `scripts/summarise_uprecheck.py` | `results/uprecheck_runs.csv` |
 | Table VII, Experiment 4 (free5GC) | `scripts/batch_pdu_f5.sh`, `scripts/batch_pdu_f5_ctl_extra.sh` | `scripts/summarise_pdu_f5.sh` | `results/pdu_f5_runs.csv` |
 | Table VII, Experiment 4 (Open5GS, user plane) | `open5gs-twoamf/scripts/batch_pdu_traffic.sh` | `open5gs-twoamf/scripts/summarise_pdu_traffic.py` | `open5gs-twoamf/pdu_traffic_runs.csv` |
 | Experiment 4 (Open5GS, session state) | runs `pdu_o5_*` | `scripts/summarise_pdu_o5.sh` | `results/pdu_o5_runs.csv` |

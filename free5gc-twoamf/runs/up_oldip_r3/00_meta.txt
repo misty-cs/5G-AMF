@@ -1,0 +1,7 @@
+UE_IMAGE=ch5/ueransim:patched AMF_IMAGE=ch5/free5gc-amf:fixed AMF2_CFG=../config_ip/amf2cfg_t3512.yaml AMF1_CFG=../config_ip/amf1cfg.yaml GNB2_CFG=gnb2cfg.yaml SUBSCRIBER=subscriber.json POST_WAIT=20 PDU= UE_CFG=uecfg.yaml
+2026-11-29T04:47:59Z
+POST subscriber: 201
+/amf1 2026-11-29T04:48:11.706872189Z
+/amf2 2026-11-29T04:48:13.632545254Z
+/ue 2026-11-29T04:48:35.295619227Z
+/gnb2 2026-11-29T04:48:43.878399838Z

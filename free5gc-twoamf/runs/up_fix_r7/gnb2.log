@@ -1,0 +1,17 @@
+UERANSIM v3.3.0
+[2026-11-29 05:17:19.756] [sctp] [info] Trying to establish SCTP connection... (10.100.200.17:38412)
+[2026-11-29 05:17:19.757] [sctp] [info] SCTP connection established (10.100.200.17:38412)
+[2026-11-29 05:17:19.758] [sctp] [debug] SCTP association setup ascId[105]
+[2026-11-29 05:17:19.758] [ngap] [debug] Sending NG Setup Request
+[2026-11-29 05:17:19.758] [ngap] [debug] NG Setup Response received
+[2026-11-29 05:17:19.758] [ngap] [info] NG Setup procedure is successful
+[2026-11-29 05:17:20.661] [rrc] [debug] UE[1] new signal detected
+[2026-11-29 05:17:26.435] [rrc] [info] RRC Setup for UE[1]
+[2026-11-29 05:17:26.436] [ngap] [debug] Initial NAS message received from UE[1]
+[2026-11-29 05:17:26.436] [ngap] [debug] No AMF matched UE[1] by GUAMI or slice sst[-1], selecting AMF[2]
+[2026-11-29 05:17:26.438] [ngap] [debug] UE Context Release Command received
+[2026-11-29 05:17:26.438] [rrc] [info] Releasing RRC connection for UE[1]
+[2026-11-29 05:17:36.461] [rrc] [info] RRC Setup for UE[1]
+[2026-11-29 05:17:36.461] [ngap] [debug] Initial NAS message received from UE[1]
+[2026-11-29 05:17:36.461] [ngap] [debug] No AMF matched UE[1] by GUAMI or slice sst[-1], selecting AMF[2]
+[2026-11-29 05:17:36.496] [ngap] [debug] Initial Context Setup Request received

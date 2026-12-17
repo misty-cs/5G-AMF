@@ -1,0 +1,21 @@
+# 2026-11-28 override for the re-test on free5GC AMF main @ 9e73eb4. Since free5gc/amf PR #251 (in 2b92cb7) the
+# AMF rejects an NF profile whose ipv4Address is a hostname ("invalid IpEndPoint IPv4"), so it cannot select
+# the v4.3.0 AUSF/UDM/PCF/NSSF registered as *.free5gc.org. This override only gives those NFs fixed IPs and
+# registers them (and the AMFs) by IP. Use: COMPOSE_FILE=docker-compose.yaml:docker-compose.ip.yaml
+# with AMF*_CFG=../config_ip/<file>. The original compose file and config/ are unchanged.
+services:
+  ausf:
+    volumes: [./config_ip/ausfcfg.yaml:/free5gc/config/ausfcfg.yaml]
+    networks: {privnet: {ipv4_address: 10.100.200.61, aliases: [ausf.free5gc.org]}}
+  udm:
+    volumes: [./config_ip/udmcfg.yaml:/free5gc/config/udmcfg.yaml]
+    networks: {privnet: {ipv4_address: 10.100.200.62, aliases: [udm.free5gc.org]}}
+  pcf:
+    volumes: [./config_ip/pcfcfg.yaml:/free5gc/config/pcfcfg.yaml]
+    networks: {privnet: {ipv4_address: 10.100.200.63, aliases: [pcf.free5gc.org]}}
+  nssf:
+    volumes: [./config_ip/nssfcfg.yaml:/free5gc/config/nssfcfg.yaml]
+    networks: {privnet: {ipv4_address: 10.100.200.64, aliases: [nssf.free5gc.org]}}
+  udr:
+    volumes: [./config_ip/udrcfg.yaml:/free5gc/config/udrcfg.yaml]
+    networks: {privnet: {ipv4_address: 10.100.200.65, aliases: [udr.free5gc.org]}}

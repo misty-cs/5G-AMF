@@ -1,0 +1,38 @@
+2026-11-29T05:14:22.945938278Z [INFO][UDM][Main] UDM version:  
+	Not specify ldflags (which link version) during go build
+	go version: go1.26.2 linux/arm64
+2026-11-29T05:14:22.948591113Z [INFO][UDM][CFG] Read config from [./config/udmcfg.yaml]
+2026-11-29T05:14:22.953128228Z [INFO][UDM][Main] Log enable is set to [true]
+2026-11-29T05:14:22.953185313Z [INFO][UDM][Main] Log level is set to [info]
+2026-11-29T05:14:22.953192521Z [INFO][UDM][Main] Report Caller is set to [false]
+2026-11-29T05:14:22.953231522Z [INFO][UDM][Util] udmconfig Info: Version[1.0.3] Description[UDM initial local configuration]
+2026-11-29T05:14:22.953669070Z [INFO][UDM][SBI] Binding addr: [udm.free5gc.org:8000]
+2026-11-29T05:14:22.953844240Z [INFO][UDM][Init] Server started
+2026-11-29T05:14:22.953866574Z [INFO][UDM][SBI] Starting server...
+2026-11-29T05:14:22.979967081Z [INFO][UDM][Main] OAuth2 setting receive from NRF: false
+2026-11-29T05:14:22.980085542Z [INFO][UDM][SBI] Start SBI server (listen on udm.free5gc.org:8000)
+2026-11-29T05:14:48.235964882Z [INFO][UDM][UEAU] Handle GenerateAuthDataRequest
+2026-11-29T05:14:48.236818602Z [INFO][UDM][Suci] scheme 0
+2026-11-29T05:14:48.236859872Z [INFO][UDM][Suci] SUPI type is IMSI
+2026-11-29T05:14:48.287456547Z [INFO][UDM][Proc] ModifyAuthenticationSubscriptionRequest:  [{replace /sequenceNumber  { 000000000024 map[] 0 }}]
+2026-11-29T05:14:48.299080609Z [INFO][UDM][GIN] | 200 |   10.100.200.61 | POST    | /nudm-ueau/v1/suci-0-208-93-0000-0-0-0000000001/security-information/generate-auth-data |  |
+2026-11-29T05:14:48.325046767Z [INFO][UDM][UEAU] Handle ConfirmAuthDataRequest
+2026-11-29T05:14:48.358865835Z [INFO][UDM][GIN] | 201 |   10.100.200.61 | POST    | /nudm-ueau/v1/imsi-208930000000001/auth-events |  |
+2026-11-29T05:14:48.373876358Z [INFO][UDM][Consumer] TwoLayerPathHandlerFunc,  imsi-208930000000001 nssai
+2026-11-29T05:14:48.374673280Z [INFO][UDM][SDM] Handle GetNssai
+2026-11-29T05:14:48.381593281Z [INFO][UDM][GIN] | 200 |   10.100.200.16 | GET     | /nudm-sdm/v2/imsi-208930000000001/nssai?plmn-id=%7B%22mcc%22%3A%22208%22%2C%22mnc%22%3A%2293%22%7D |  |
+2026-11-29T05:14:48.392297743Z [INFO][UDM][UECM] Handle RegistrationAmf3gppAccess
+2026-11-29T05:14:48.392338845Z [INFO][UDM][UECM] UEID: imsi-208930000000001
+2026-11-29T05:14:48.417226478Z [INFO][UDM][GIN] | 201 |   10.100.200.16 | PUT     | /nudm-uecm/v1/imsi-208930000000001/registrations/amf-3gpp-access |  |
+2026-11-29T05:14:48.420478667Z [INFO][UDM][Consumer] TwoLayerPathHandlerFunc,  imsi-208930000000001 am-data
+2026-11-29T05:14:48.420586863Z [INFO][UDM][SDM] Handle GetAmData
+2026-11-29T05:14:48.428336768Z [INFO][UDM][GIN] | 200 |   10.100.200.16 | GET     | /nudm-sdm/v2/imsi-208930000000001/am-data?plmn-id=%7B%22mcc%22%3A%22208%22%2C%22mnc%22%3A%2293%22%7D |  |
+2026-11-29T05:14:48.433584319Z [INFO][UDM][Consumer] TwoLayerPathHandlerFunc,  imsi-208930000000001 smf-select-data
+2026-11-29T05:14:48.433649823Z [INFO][UDM][SDM] Handle GetSmfSelectData
+2026-11-29T05:14:48.440167553Z [INFO][UDM][GIN] | 200 |   10.100.200.16 | GET     | /nudm-sdm/v2/imsi-208930000000001/smf-select-data?plmn-id=%7B%22mcc%22%3A%22208%22%2C%22mnc%22%3A%2293%22%7D |  |
+2026-11-29T05:14:48.441716864Z [INFO][UDM][Consumer] TwoLayerPathHandlerFunc,  imsi-208930000000001 ue-context-in-smf-data
+2026-11-29T05:14:48.441797603Z [INFO][UDM][SDM] Handle GetUeContextInSmfData
+2026-11-29T05:14:48.448120330Z [INFO][UDM][GIN] | 200 |   10.100.200.16 | GET     | /nudm-sdm/v2/imsi-208930000000001/ue-context-in-smf-data |  |
+2026-11-29T05:14:48.450008668Z [INFO][UDM][Consumer] TwoLayerPathHandlerFunc,  imsi-208930000000001 sdm-subscriptions
+2026-11-29T05:14:48.450694214Z [INFO][UDM][SDM] Handle Subscribe
+2026-11-29T05:14:48.457860825Z [INFO][UDM][GIN] | 201 |   10.100.200.16 | POST    | /nudm-sdm/v2/imsi-208930000000001/sdm-subscriptions |  |

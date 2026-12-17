@@ -1,0 +1,82 @@
+UERANSIM v3.3.0
+[2026-11-29 05:31:26.308] [nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2026-11-29 05:31:26.310] [rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+[2026-11-29 05:31:26.310] [nas] [info] Selected plmn[208/93]
+[2026-11-29 05:31:26.310] [rrc] [info] Selected cell plmn[208/93] tac[1] category[SUITABLE]
+[2026-11-29 05:31:26.310] [nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+[2026-11-29 05:31:26.310] [nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-11-29 05:31:26.310] [nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-11-29 05:31:26.310] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-29 05:31:26.310] [nas] [debug] Sending Initial Registration
+[2026-11-29 05:31:26.311] [rrc] [debug] Sending RRC Setup Request
+[2026-11-29 05:31:26.311] [nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-29 05:31:26.312] [rrc] [info] RRC connection established
+[2026-11-29 05:31:26.312] [rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-11-29 05:31:26.312] [nas] [info] UE switches to state [CM-CONNECTED]
+[2026-11-29 05:31:26.392] [nas] [debug] Authentication Request received
+[2026-11-29 05:31:26.392] [nas] [debug] Received SQN [000000000023]
+[2026-11-29 05:31:26.392] [nas] [debug] SQN-MS [000000000000]
+[2026-11-29 05:31:26.412] [nas] [debug] Security Mode Command received
+[2026-11-29 05:31:26.412] [nas] [debug] Selected integrity[2] ciphering[0]
+[2026-11-29 05:31:26.474] [nas] [debug] Registration accept received
+[2026-11-29 05:31:26.475] [nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-29 05:31:26.475] [nas] [debug] Sending Registration Complete
+[2026-11-29 05:31:26.475] [nas] [info] Initial Registration is successful
+[2026-11-29 05:31:26.678] [nas] [debug] Configuration Update Command received
+[2026-11-29 05:31:35.626] [rrc] [debug] New signal detected for cell[2], total [2] cells in coverage
+[2026-11-29 05:31:40.697] [rrc] [debug] Signal lost for cell[1], total [1] cells in coverage
+[2026-11-29 05:31:40.697] [nas] [error] Radio link failure detected
+[2026-11-29 05:31:40.697] [nas] [info] UE switches to state [CM-IDLE]
+[2026-11-29 05:31:40.697] [nas] [info] UE switches to state [MM-REGISTERED/PS]
+[2026-11-29 05:31:40.697] [nas] [info] UE switches to state [MM-REGISTERED/PLMN-SEARCH]
+[2026-11-29 05:31:41.320] [rrc] [info] Selected cell plmn[208/93] tac[2] category[SUITABLE]
+[2026-11-29 05:31:41.320] [nas] [info] UE switches to state [MM-REGISTERED/PS]
+[2026-11-29 05:31:41.320] [nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-29 05:31:41.320] [nas] [debug] Mobility registration updating required due to [ENTER-UNLISTED-TRACKING-AREA]
+[2026-11-29 05:31:41.320] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-29 05:31:41.320] [nas] [debug] Sending Mobility Registration with update cause [ENTER-UNLISTED-TRACKING-AREA]
+[2026-11-29 05:31:41.320] [nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-29 05:31:41.320] [rrc] [debug] Sending RRC Setup Request
+[2026-11-29 05:31:41.320] [rrc] [info] RRC connection established
+[2026-11-29 05:31:41.320] [rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-11-29 05:31:41.320] [nas] [info] UE switches to state [CM-CONNECTED]
+[2026-11-29 05:31:41.321] [nas] [error] Mobility Registration failed [IMPLICITY_DEREGISTERED]
+[2026-11-29 05:31:41.321] [nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-11-29 05:31:41.321] [nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-11-29 05:31:41.321] [nas] [debug] Sending Initial Registration
+[2026-11-29 05:31:41.321] [nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-29 05:31:41.321] [rrc] [debug] RRC Release received
+[2026-11-29 05:31:41.322] [nas] [info] UE switches to state [CM-IDLE]
+[2026-11-29 05:31:41.322] [nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+[2026-11-29 05:31:41.322] [nas] [info] UE switches to state [5U2-NOT-UPDATED]
+[2026-11-29 05:31:41.322] [nas] [info] UE switches to state [MM-DEREGISTERED/ATTEMPTING-REGISTRATION]
+[2026-11-29 05:31:51.370] [nas] [debug] NAS timer[3511] expired [1]
+[2026-11-29 05:31:51.370] [nas] [debug] Initial registration required due to [T3511-EXPIRY-IN-ATT-REG]
+[2026-11-29 05:31:51.370] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-29 05:31:51.370] [nas] [debug] Sending Initial Registration
+[2026-11-29 05:31:51.370] [nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-29 05:31:51.370] [rrc] [debug] Sending RRC Setup Request
+[2026-11-29 05:31:51.371] [rrc] [info] RRC connection established
+[2026-11-29 05:31:51.371] [rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-11-29 05:31:51.371] [nas] [info] UE switches to state [CM-CONNECTED]
+[2026-11-29 05:31:51.397] [nas] [debug] Registration accept received
+[2026-11-29 05:31:51.397] [nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-29 05:31:51.397] [nas] [info] UE switches to state [5U1-UPDATED]
+[2026-11-29 05:31:51.397] [nas] [debug] Sending Registration Complete
+[2026-11-29 05:31:51.397] [nas] [info] Initial Registration is successful
+[2026-11-29 05:31:51.606] [nas] [debug] Configuration Update Command received
+[2026-11-29 05:32:00.327] [rrc] [debug] RRC Release received
+[2026-11-29 05:32:00.327] [nas] [info] UE switches to state [CM-IDLE]
+[2026-11-29 05:32:30.440] [nas] [debug] NAS timer[3512] expired [1]
+[2026-11-29 05:32:30.440] [nas] [debug] Mobility registration updating required due to [T3512-EXPIRY]
+[2026-11-29 05:32:30.440] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-29 05:32:30.440] [nas] [debug] Sending Periodic Registration with update cause [T3512-EXPIRY]
+[2026-11-29 05:32:30.440] [nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-29 05:32:30.440] [rrc] [debug] Sending RRC Setup Request
+[2026-11-29 05:32:30.441] [rrc] [info] RRC connection established
+[2026-11-29 05:32:30.441] [rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-11-29 05:32:30.441] [nas] [info] UE switches to state [CM-CONNECTED]
+[2026-11-29 05:32:30.444] [nas] [debug] Registration accept received
+[2026-11-29 05:32:30.444] [nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-29 05:32:30.444] [nas] [info] Periodic Registration is successful
+[2026-11-29 05:32:30.653] [nas] [debug] Configuration Update Command received

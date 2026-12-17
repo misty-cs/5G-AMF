@@ -1,0 +1,20 @@
+2026-11-29T05:38:13.518420395Z [INFO][PCF][Main] pcf
+2026-11-29T05:38:13.518921948Z [INFO][PCF][Main] PCF version:  
+	Not specify ldflags (which link version) during go build
+	go version: go1.26.2 linux/arm64
+2026-11-29T05:38:13.520914754Z [INFO][PCF][CFG] Read config from [./config/pcfcfg.yaml]
+2026-11-29T05:38:13.523296153Z [INFO][PCF][Main] Log enable is set to [true]
+2026-11-29T05:38:13.523366560Z [INFO][PCF][Main] Log level is set to [info]
+2026-11-29T05:38:13.523371598Z [INFO][PCF][Main] Report Caller is set to [false]
+2026-11-29T05:38:13.523396039Z [INFO][PCF][Util] pcfconfig Info: Version[1.0.2] Description[PCF initial local configuration]
+2026-11-29T05:38:13.523999893Z [INFO][PCF][SBI] Binding addr: [pcf.free5gc.org:8000]
+2026-11-29T05:38:13.524032078Z [INFO][PCF][Init] Server started
+2026-11-29T05:38:13.530849387Z [ERRO][PCF][Consumer] PCF register to NRF Error[Put "http://nrf.free5gc.org:8000/nnrf-nfm/v1/nf-instances/7b85609e-9058-4f93-b732-76e9bfc064c2": dial tcp 10.100.200.3:8000: connect: connection refused]
+2026-11-29T05:38:15.546975987Z [INFO][PCF][Main] OAuth2 setting receive from NRF: false
+2026-11-29T05:38:15.547038943Z [INFO][PCF][SBI] Start SBI server (listen on pcf.free5gc.org:8000)
+2026-11-29T05:38:36.409304177Z [INFO][PCF][AmPol] Handle AM Policy Create Request
+2026-11-29T05:38:36.419469264Z [INFO][PCF][GIN] | 201 |   10.100.200.16 | POST    | /npcf-am-policy-control/v1/policies |  |
+2026-11-29T05:39:04.404663084Z [INFO][PCF][AmPol] Handle AM Policy Association Delete
+2026-11-29T05:39:04.405021439Z [INFO][PCF][GIN] | 204 |   10.100.200.16 | DELETE  | /npcf-am-policy-control/v1/policies/imsi-208930000000001-1 |  |
+2026-11-29T05:39:04.409305422Z [INFO][PCF][AmPol] Handle AM Policy Create Request
+2026-11-29T05:39:04.414245383Z [INFO][PCF][GIN] | 201 |   10.100.200.17 | POST    | /npcf-am-policy-control/v1/policies |  |
